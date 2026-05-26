@@ -1,0 +1,14 @@
+{
+  "@class": "org.apereo.cas.services.CasRegisteredService",
+  "serviceId": "^(http|https)://(keycloak\\.localhost|localhost|127\\.0\\.0\\.1):8080/.*",
+  "name": "Keycloak CAS Broker",
+  "id": 10000001,
+  "description": "Keycloak jako broker dla CAS PRz",
+  "evaluationOrder": 1,
+  "enabled": true,
+  "ssoEnabled": true,
+  "logoutType": "NONE",
+  "attributeReleasePolicy": {
+    "@class": "org.apereo.cas.services.ReturnAllAttributeReleasePolicy"
+  }
+}

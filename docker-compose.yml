@@ -1,0 +1,171 @@
+services:
+  traefik:
+    image: traefik:v3.6
+    container_name: traefik
+    restart: unless-stopped
+    ports:
+      - "8080:8080"
+      - "8081:8081"
+      - "8082:8082"
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock:ro
+    command:
+      - --log.level=INFO
+      - --api.insecure=true
+      - --api.dashboard=true
+      - --entrypoints.traefik.address=:8081
+      - --entrypoints.web-kc.address=:8080
+      - --entrypoints.web-cas.address=:8082
+      - --providers.docker=true
+      - --providers.docker.exposedByDefault=false
+    networks:
+      spk_auth:
+        aliases:
+          - keycloak.localhost
+          - cas.localhost
+
+  db:
+    image: postgres:15
+    restart: always
+    environment:
+      POSTGRES_USER: user
+      POSTGRES_PASSWORD: password
+      POSTGRES_DB: app_db
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    ports:
+      - "5433:5432"
+    networks:
+      - spk_auth
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U user -d app_db"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+      start_period: 10s
+
+  keycloak_db:
+    image: postgres:15
+    restart: always
+    environment:
+      POSTGRES_USER: user
+      POSTGRES_PASSWORD: password
+      POSTGRES_DB: keycloak_db
+    volumes:
+      - kc_postgres_data:/var/lib/postgresql/data
+    ports:
+      - "5434:5432"
+    networks:
+      - spk_auth
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U user -d keycloak_db"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+      start_period: 10s
+
+  cas:
+    image: docker.io/apereo/cas:7.3.6
+    restart: unless-stopped
+    depends_on:
+      - traefik
+    environment:
+      SERVER_SSL_ENABLED: "false"
+      SERVER_PORT: "8089"
+      SERVER_FORWARD_HEADERS_STRATEGY: framework
+      CAS_SERVER_NAME: http://cas.localhost:8082
+      CAS_SERVER_PREFIX: http://cas.localhost:8082/cas
+      CAS_SERVER_SSL_ENABLED: "false"
+      CAS_HTTP_WEB_REQUEST_X_FORWARDED_HEADERS_ENABLED: "true"
+      CAS_SERVICE_REGISTRY_CORE_INIT_FROM_JSON: "true"
+      CAS_SERVICE_REGISTRY_JSON_LOCATION: file:/etc/cas/services
+
+      CAS_AUTHN_ACCEPT_USERS: "student::student,teacher::teacher"
+      CAS_AUTHN_ATTRIBUTE_REPOSITORY_JSON_0_LOCATION: file:/tmp/attributes/attributes.json
+      CAS_AUTHN_ATTRIBUTE_REPOSITORY_JSON_0_STATE: ACTIVE
+      CAS_AUTHN_ATTRIBUTE_REPOSITORY_CORE_DEFAULT_ATTRIBUTES_TO_RELEASE: givenname,mail,sn,uid,department
+      CAS_PERSON_DIRECTORY_ATTRIBUTE_RESOLUTION_ENABLED: "true"
+    volumes:
+      - ./cas/services:/etc/cas/services
+      - ./cas/repository/attributes.json:/tmp/attributes/attributes.json
+    labels:
+      - "traefik.enable=true"
+      - "traefik.http.routers.cas.rule=Host(`cas.localhost`) || Host(`localhost`)"
+      - "traefik.http.routers.cas.entrypoints=web-cas"
+      - "traefik.http.services.cas.loadbalancer.server.port=8089"
+    networks:
+      - spk_auth
+
+  keycloak:
+    image: quay.io/keycloak/keycloak:26.6.0
+    container_name: keycloak
+    restart: unless-stopped
+    depends_on:
+      keycloak_db:
+        condition: service_healthy
+    volumes:
+      - ./keycloak/providers:/opt/keycloak/providers
+      - ./keycloak/themes:/opt/keycloak/themes
+      - ./keycloak/realms:/opt/keycloak/data/import
+    environment:
+      KC_DB: postgres
+      KC_DB_URL: jdbc:postgresql://keycloak_db:5432/keycloak_db
+      KC_DB_USERNAME: user
+      KC_DB_PASSWORD: password
+      KC_PROXY_HEADERS: xforwarded
+      KC_BOOTSTRAP_ADMIN_USERNAME: admin
+      KC_BOOTSTRAP_ADMIN_PASSWORD: admin123
+      KC_HOSTNAME: keycloak.localhost
+      KC_HOSTNAME_PORT: 8080
+      KC_HOSTNAME_STRICT: "false"
+      KC_HOSTNAME_STRICT_HTTPS: "false"
+      KC_HOSTNAME_STRICT_BACKCHANNEL: "false"
+      KC_THEME_CACHE_THEMES: "false"
+      KC_THEME_CACHE_TEMPLATES: "false"
+      KC_HTTP_ENABLED: "true"
+      KC_HTTP_PORT: "8088"
+    command: start-dev --features=scripts --import-realm
+    labels:
+      - "traefik.enable=true"
+      - "traefik.http.routers.keycloak.rule=Host(`keycloak.localhost`) || Host(`localhost`)"
+      - "traefik.http.routers.keycloak.entrypoints=web-kc"
+      - "traefik.http.services.keycloak.loadbalancer.server.port=8088"
+    networks:
+      - spk_auth
+
+  gotenberg:
+    image: docker.io/gotenberg/gotenberg:8
+    restart: always
+    ports:
+      - "3000:3000"
+    networks:
+      - spk_auth
+
+  fastapi:
+    build: .
+    container_name: fastapi
+    ports:
+      - "8000:8000"
+    depends_on:
+      db:
+        condition: service_healthy
+      gotenberg:
+        condition: service_started
+    environment:
+      DEBUG: "True"
+      DATABASE_URL: postgresql://user:password@db:5432/app_db
+      GOTENBERG_URL: http://gotenberg:3000
+    env_file:
+      - .env
+    volumes:
+      - .:/app
+    networks:
+      - spk_auth
+
+networks:
+  spk_auth:
+    name: spk_auth
+
+volumes:
+  postgres_data:
+  kc_postgres_data:

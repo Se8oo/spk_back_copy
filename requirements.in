@@ -1,0 +1,12 @@
+fastapi
+fastapi-mail
+pydantic-settings
+uvicorn[standard]
+sqlalchemy
+psycopg2-binary
+alembic
+python-dotenv
+httpx
+python-multipart
+pytest
+requests

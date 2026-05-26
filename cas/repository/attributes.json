@@ -1,0 +1,14 @@
+{
+  "student": {
+    "mail": ["student@prz.edu.pl"],
+    "givenname": ["Jan"],
+    "sn": ["Kowalski"],
+    "uid": ["student"]
+  },
+  "teacher": {
+    "mail": ["teacher@prz.edu.pl"],
+    "givenname": ["Adam"],
+    "sn": ["Nowak"],
+    "uid": ["teacher"]
+  }
+}

@@ -1,0 +1,530 @@
+[
+  {
+    "pk": 1,
+    "fields": {
+      "name": "Koło Naukowe Inżynierii Środowiska",
+      "faculty": "Wydział Budownictwa, Inżynierii Środowiska i Architektury",
+      "patron": "Adam Masłoń"
+    }
+  },
+  {
+    "pk": 2,
+    "fields": {
+      "name": "Koło Naukowe Budowlanych-Sekcja konstrukcyjna",
+      "faculty": "Wydział Budownictwa, Inżynierii Środowiska i Architektury",
+      "patron": "Zdzisław Pisarek"
+    }
+  },
+  {
+    "pk": 3,
+    "fields": {
+      "name": "Koło Naukowe Geodetów \"GLOB\"",
+      "faculty": "Wydział Budownictwa, Inżynierii Środowiska i Architektury",
+      "patron": "Grzegorz Oleniacz"
+    }
+  },
+  {
+    "pk": 4,
+    "fields": {
+      "name": "Koło Naukowe Mostowców",
+      "faculty": "Wydział Budownictwa, Inżynierii Środowiska i Architektury",
+      "patron": "Bartosz Piątek"
+    }
+  },
+  {
+    "pk": 5,
+    "fields": {
+      "name": "Koło Naukowe Drogowców",
+      "faculty": "Wydział Budownictwa, Inżynierii Środowiska i Architektury",
+      "patron": "Mateusz Szarata"
+    }
+  },
+  {
+    "pk": 6,
+    "fields": {
+      "name": "Koło Architektoniczne ZARYS",
+      "faculty": "Wydział Budownictwa, Inżynierii Środowiska i Architektury",
+      "patron": "Tomasz Tomaszek"
+    }
+  },
+  {
+    "pk": 7,
+    "fields": {
+      "name": "Koło Naukowe Mechaniki Budowli",
+      "faculty": "Wydział Budownictwa, Inżynierii Środowiska i Architektury",
+      "patron": "Piotr Nazarko"
+    }
+  },
+  {
+    "pk": 8,
+    "fields": {
+      "name": "Koło Naukowe \"da Vinci\"",
+      "faculty": "Wydział Budownictwa, Inżynierii Środowiska i Architektury",
+      "patron": "Michał Musiał"
+    }
+  },
+  {
+    "pk": 9,
+    "fields": {
+      "name": "Koło Naukowe Studentów HVAC Ogrzewanie, Wentylacja, Klimatyzacja",
+      "faculty": "Wydział Budownictwa, Inżynierii Środowiska i Architektury",
+      "patron": "Elżbieta Rybak - Wilusz"
+    }
+  },
+  {
+    "pk": 10,
+    "fields": {
+      "name": "Koło Naukowe Komputerowe Kształtowanie form i konstrukcji budynków - Grafika inżynierska",
+      "faculty": "Wydział Budownictwa, Inżynierii Środowiska i Architektury",
+      "patron": "Jacek Abramczyk"
+    }
+  },
+  {
+    "pk": 11,
+    "fields": {
+      "name": "Koło Naukowe Lotników",
+      "faculty": "Wydział Budowy Maszyn i Lotnictwa",
+      "patron": "Tomasz Lis"
+    }
+  },
+  {
+    "pk": 12,
+    "fields": {
+      "name": "Koło Naukowe Mechaników-Sekcja Samochodowa",
+      "faculty": "Wydział Budowy Maszyn i Lotnictwa",
+      "patron": "Paweł Wojewoda"
+    }
+  },
+  {
+    "pk": 13,
+    "fields": {
+      "name": "Koło Naukowe Robotyki \"Mechatronik\"",
+      "faculty": "Wydział Budowy Maszyn i Lotnictwa",
+      "patron": "Dariusz Szybicki"
+    }
+  },
+  {
+    "pk": 14,
+    "fields": {
+      "name": "Koło Naukowe Szybowników \"Bezmiechowa\"",
+      "faculty": "Wydział Budowy Maszyn i Lotnictwa",
+      "patron": "Andrzej Majka"
+    }
+  },
+  {
+    "pk": 15,
+    "fields": {
+      "name": "Koło Naukowe Inżynierii Zarządzania",
+      "faculty": "Wydział Budowy Maszyn i Lotnictwa",
+      "patron": "Andrzej Pacana"
+    }
+  },
+  {
+    "pk": 16,
+    "fields": {
+      "name": "Koło Naukowe EUROAVIA",
+      "faculty": "Wydział Budowy Maszyn i Lotnictwa",
+      "patron": "Grzegorz Drupka"
+    }
+  },
+  {
+    "pk": 17,
+    "fields": {
+      "name": "Koło Naukowe Programowanie i Automatyzacja Obróbki",
+      "faculty": "Wydział Budowy Maszyn i Lotnictwa",
+      "patron": "Robert Babiarz"
+    }
+  },
+  {
+    "pk": 18,
+    "fields": {
+      "name": "Koło Naukowe Transport",
+      "faculty": "Wydział Budowy Maszyn i Lotnictwa",
+      "patron": "Krzysztof Lew"
+    }
+  },
+  {
+    "pk": 19,
+    "fields": {
+      "name": "Koło naukowe inżynierii materiałowej AMSA",
+      "faculty": "Wydział Budowy Maszyn i Lotnictwa",
+      "patron": "Jacek Nawrocki"
+    }
+  },
+  {
+    "pk": 20,
+    "fields": {
+      "name": "Koło Naukowe Kosmonautyki",
+      "faculty": "Wydział Budowy Maszyn i Lotnictwa",
+      "patron": "Radosław Kołodziejczyk"
+    }
+  },
+  {
+    "pk": 21,
+    "fields": {
+      "name": "Koło Naukowe Nowoczesnych Systemów Komputerowych i Inżynierii Produkcji",
+      "faculty": "Wydział Budowy Maszyn i Lotnictwa",
+      "patron": "Sławomir Świrad"
+    }
+  },
+  {
+    "pk": 22,
+    "fields": {
+      "name": "Koło Naukowe Formuła Student Rzeszów",
+      "faculty": "Wydział Budowy Maszyn i Lotnictwa",
+      "patron": "Piotr Strojny"
+    }
+  },
+  {
+    "pk": 23,
+    "fields": {
+      "name": "Koło Naukowe Szybkiego Prototypowania i Wzornictwa Przemysłowego",
+      "faculty": "Wydział Budowy Maszyn i Lotnictwa",
+      "patron": "Dawid Wydrzyński"
+    }
+  },
+  {
+    "pk": 24,
+    "fields": {
+      "name": "Koło Naukowe Studentów Chemii \"Esprit\"",
+      "faculty": "Wydział Chemiczny",
+      "patron": "Wiktor Bukowski"
+    }
+  },
+  {
+    "pk": 25,
+    "fields": {
+      "name": "Koło Naukowe Insert",
+      "faculty": "Wydział Chemiczny",
+      "patron": "Łukasz Uram"
+    }
+  },
+  {
+    "pk": 26,
+    "fields": {
+      "name": "Studenckie i Doktoranckie Koło Naukowe Inżynierii Chemicznej i Farmaceutycznej IPSUM",
+      "faculty": "Wydział Chemiczny",
+      "patron": "Paweł Chmielarz"
+    }
+  },
+  {
+    "pk": 27,
+    "fields": {
+      "name": "Koło Naukowe Elektroenergetyków",
+      "faculty": "Wydział Elektrotechniki i Informatyki",
+      "patron": "Henryk Wachta"
+    }
+  },
+  {
+    "pk": 28,
+    "fields": {
+      "name": "Koło Naukowe Informatyków – \"Kod\"",
+      "faculty": "Wydział Elektrotechniki i Informatyki",
+      "patron": "Bartosz Trybus"
+    }
+  },
+  {
+    "pk": 29,
+    "fields": {
+      "name": "Koło Naukowe Systemów Złożonych",
+      "faculty": "Wydział Elektrotechniki i Informatyki",
+      "patron": "Michał Wroński"
+    }
+  },
+  {
+    "pk": 30,
+    "fields": {
+      "name": "Koło Naukowe Pomiarowców \"6 sigma\"",
+      "faculty": "Wydział Elektrotechniki i Informatyki",
+      "patron": "Jakub Wojturski"
+    }
+  },
+  {
+    "pk": 31,
+    "fields": {
+      "name": "Koło Naukowe \"ROBO\"",
+      "faculty": "Wydział Elektrotechniki i Informatyki",
+      "patron": "Tomasz Żabiński"
+    }
+  },
+  {
+    "pk": 32,
+    "fields": {
+      "name": "Koło Naukowe Elektroniki i Technologii Informacyjnych",
+      "faculty": "Wydział Elektrotechniki i Informatyki",
+      "patron": "Bartosz Pawłowicz"
+    }
+  },
+  {
+    "pk": 33,
+    "fields": {
+      "name": "Koło Naukowe Elektryków \"Mega Volt\"",
+      "faculty": "Wydział Elektrotechniki i Informatyki",
+      "patron": "Sebastian Hajder"
+    }
+  },
+  {
+    "pk": 34,
+    "fields": {
+      "name": "Koło Naukowe Interakcji Człowiek – Komputer GEST",
+      "faculty": "Wydział Elektrotechniki i Informatyki",
+      "patron": "Tomasz Kapuściński"
+    }
+  },
+  {
+    "pk": 35,
+    "fields": {
+      "name": "Koło Naukowe IT",
+      "faculty": "Wydział Elektrotechniki i Informatyki",
+      "patron": "Bogusław Rymut"
+    }
+  },
+  {
+    "pk": 36,
+    "fields": {
+      "name": "Koło Naukowe Podstaw Elektroniki",
+      "faculty": "Wydział Elektrotechniki i Informatyki",
+      "patron": "Mirosław Sobaszek"
+    }
+  },
+  {
+    "pk": 37,
+    "fields": {
+      "name": "Koło Naukowe Something about IT Security",
+      "faculty": "Wydział Elektrotechniki i Informatyki",
+      "patron": "Mariusz Nycz"
+    }
+  },
+  {
+    "pk": 38,
+    "fields": {
+      "name": "Koło Naukowe ENERGA",
+      "faculty": "Wydział Elektrotechniki i Informatyki",
+      "patron": "Damian Mazur"
+    }
+  },
+  {
+    "pk": 39,
+    "fields": {
+      "name": "Koło Naukowe Robotyki Stosowanej i Systemów Wbudowanych",
+      "faculty": "Wydział Elektrotechniki i Informatyki",
+      "patron": "Dominik Ożóg"
+    }
+  },
+  {
+    "pk": 40,
+    "fields": {
+      "name": "Koło Naukowe \"PIORUN\"",
+      "faculty": "Wydział Elektrotechniki i Informatyki",
+      "patron": "Robert Ziemba"
+    }
+  },
+  {
+    "pk": 41,
+    "fields": {
+      "name": "Koło Naukowe Elektromobilności",
+      "faculty": "Wydział Elektrotechniki i Informatyki",
+      "patron": "Piotr Bogusz"
+    }
+  },
+  {
+    "pk": 42,
+    "fields": {
+      "name": "Koło Naukowe Foton",
+      "faculty": "Wydział Matematyki i Fizyki Stosowanej",
+      "patron": "Tomasz Więcek"
+    }
+  },
+  {
+    "pk": 43,
+    "fields": {
+      "name": "Koło Naukowe Odnawialne źródła energii \"ERG\"",
+      "faculty": "Wydział Matematyki i Fizyki Stosowanej",
+      "patron": "Julian Traciak"
+    }
+  },
+  {
+    "pk": 44,
+    "fields": {
+      "name": "Koło Naukowe Studentów Matematyki",
+      "faculty": "Wydział Matematyki i Fizyki Stosowanej",
+      "patron": "Janusz Dronka"
+    }
+  },
+  {
+    "pk": 45,
+    "fields": {
+      "name": "Koło Naukowe inżynierii medycznej X-med",
+      "faculty": "Wydział Matematyki i Fizyki Stosowanej",
+      "patron": "Sławomir Wolski"
+    }
+  },
+  {
+    "pk": 46,
+    "fields": {
+      "name": "Koło Naukowe Machine Learning",
+      "faculty": "Wydział Matematyki i Fizyki Stosowanej",
+      "patron": "Ewa Rejwer-Kosińska"
+    }
+  },
+  {
+    "pk": 47,
+    "fields": {
+      "name": "Koło Naukowe Komputerowego Wspomagania Projektowania",
+      "faculty": "Wydział Mechaniczno- Technologiczny",
+      "patron": "Sylwia Sikorska -Czupryna"
+    }
+  },
+  {
+    "pk": 48,
+    "fields": {
+      "name": "Koło Naukowe Obrabiarek Sterowanych Numerycznie",
+      "faculty": "Wydział Mechaniczno- Technologiczny",
+      "patron": "Krzysztof Szwajka"
+    }
+  },
+  {
+    "pk": 49,
+    "fields": {
+      "name": "Koło Naukowe Informatyki Przemysłowej",
+      "faculty": "Wydział Mechaniczno- Technologiczny",
+      "patron": "Andrzej Chmielowiec"
+    }
+  },
+  {
+    "pk": 50,
+    "fields": {
+      "name": "Koło Naukowe Aero Team",
+      "faculty": "Wydział Mechaniczno- Technologiczny",
+      "patron": "Andrzej Łączek"
+    }
+  },
+  {
+    "pk": 51,
+    "fields": {
+      "name": "Koło Naukowe Ubezpieczeń",
+      "faculty": "Wydział Zarządzania",
+      "patron": "Robert Dankiewicz"
+    }
+  },
+  {
+    "pk": 52,
+    "fields": {
+      "name": "Koło Naukowe Komunikacji Marketingowej  \"Brief\"",
+      "faculty": "Wydział Zarządzania",
+      "patron": "Hanna Hall"
+    }
+  },
+  {
+    "pk": 53,
+    "fields": {
+      "name": "Koło Naukowe Młodych Ekonomistów",
+      "faculty": "Wydział Zarządzania",
+      "patron": "Marzena Hajduk - Stelmachowicz"
+    }
+  },
+  {
+    "pk": 54,
+    "fields": {
+      "name": "Koło Naukowo – Badawcze Turystyki \"Tuptuś\"",
+      "faculty": "Wydział Zarządzania",
+      "patron": "Artur Stec"
+    }
+  },
+  {
+    "pk": 55,
+    "fields": {
+      "name": "Koło Naukowe Innowacyjnej Przedsiębiorczości, EKO zarządzania i Jakości Życia - Ekobiznes",
+      "faculty": "Wydział Zarządzania",
+      "patron": "Sylwia Dziedzic"
+    }
+  },
+  {
+    "pk": 56,
+    "fields": {
+      "name": "Koło Naukowe Controllingu i Rachunkowości Zarządczej",
+      "faculty": "Wydział Zarządzania",
+      "patron": "Łukasz Szydełko"
+    }
+  },
+  {
+    "pk": 57,
+    "fields": {
+      "name": "Koło Naukowe Logistyków \"LogON\"",
+      "faculty": "Wydział Zarządzania",
+      "patron": "Paulina Bełch"
+    }
+  },
+  {
+    "pk": 58,
+    "fields": {
+      "name": "Koło Naukowe Upowszechniania Kultury Innowacyjności",
+      "faculty": "Wydział Zarządzania",
+      "patron": "Teresa Bal-Woźniak"
+    }
+  },
+  {
+    "pk": 59,
+    "fields": {
+      "name": "Koło Naukowe Eurointegracja",
+      "faculty": "Wydział Zarządzania",
+      "patron": "Mariusz Ruszel"
+    }
+  },
+  {
+    "pk": 60,
+    "fields": {
+      "name": "Koło Naukowe Finansów i Zarządzania",
+      "faculty": "Wydział Zarządzania",
+      "patron": "Mirosław Sołtysiak"
+    }
+  },
+  {
+    "pk": 61,
+    "fields": {
+      "name": "Koło Naukowe Rachunkowości \"ASSETS\"",
+      "faculty": "Wydział Zarządzania",
+      "patron": "Grzegorz Lew"
+    }
+  },
+  {
+    "pk": 62,
+    "fields": {
+      "name": "Koło Naukowe Studentów Bezpieczeństwa Wewnętrznego Enigma",
+      "faculty": "Wydział Zarządzania",
+      "patron": "Katarzyna Purc – Kurowicka"
+    }
+  },
+  {
+    "pk": 63,
+    "fields": {
+      "name": "Koło Naukowe Luminol",
+      "faculty": "Wydział Zarządzania",
+      "patron": "Artur Polakiewicz"
+    }
+  },
+  {
+    "pk": 64,
+    "fields": {
+      "name": "Koło Naukowe \"Project5\"",
+      "faculty": "Wydział Zarządzania",
+      "patron": "Agata Wojciechowska"
+    }
+  },
+  {
+    "pk": 65,
+    "fields": {
+      "name": "Studenckie Koło Naukowe Bezpieczeństwa Lotniczego \"Eskadra\"",
+      "faculty": "Wydział Zarządzania",
+      "patron": "Grzegorz Rosłan"
+    }
+  },
+  {
+    "pk": 66,
+    "fields": {
+      "name": "Koło Strzeleckie PRz \"KALIBER\"",
+      "faculty": "Wydział Zarządzania",
+      "patron": "Zenon Opiekun"
+    }
+  }
+]
